@@ -111,8 +111,8 @@ CROSS
 		$(find "$build/subprojects" -name '*.a') 2>/dev/null
 }
 
-slice ios iphoneos arm64 -miphoneos-version-min=18.0
-slice ios-sim iphonesimulator arm64 -mios-simulator-version-min=18.0
+slice ios iphoneos arm64 -miphoneos-version-min=17.4
+slice ios-sim iphonesimulator arm64 -mios-simulator-version-min=17.4
 slice tvos appletvos arm64 -mtvos-version-min=18.0
 slice tvos-sim appletvsimulator arm64 -mtvos-simulator-version-min=18.0
 macos=""
